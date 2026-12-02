@@ -1,0 +1,92 @@
+## The motif as shapes
+The motif is a vector drawing, and here are its shapes as text, measured in your canvas's pixels (x from 0 at the left
+to 800, y from 0 at the top to 565). They are listed back to front: what comes first lies behind what comes later, so
+this is also a good order to paint in. Each shape has its colours as (r, g, b), its box as "x,y to x,y" (left top to
+right bottom) and points along its outline as x,y. Use these numbers to put every thing where it belongs and at its
+size. Do not draw the outlines as lines: fill a shape with strokes that follow its form, and let small marks stay
+small.
+
+background:
+- sky: (82,123,164) to (123,150,179), box 0,0 to 800,565, outline 0,0 800,0 800,565 0,565
+- halo: round, centre 153,94, 116 wide, 116 high, (230,230,210) to (220,227,223)
+- moon: round, centre 153,93, 53 wide, 53 high, (255,252,233) to (233,224,193)
+- 5 small patches (215,208,184), faint, at 143,81 160,81 138,95 152,103 169,97
+- (58,76,98), box 0,185 to 800,394, outline 0,259 9,217 92,259 143,209 201,243 736,216 800,394 0,394
+- twig (faint), box -15,186 to 49,403: 5 thin lines (85,81,91); 3 thin lines (184,200,215)
+- twig (faint), box 33,211 to 85,404: 5 thin lines (85,81,91); 3 thin lines (184,200,215)
+- twig (faint), box 743,137 to 795,411: 5 thin lines (85,81,91); 3 thin lines (184,200,215)
+- twig (faint), box 764,143 to 820,417: 5 thin lines (85,81,91); 3 thin lines (184,200,215)
+- twig (faint), box 735,190 to 775,407: 5 thin lines (85,81,91); 3 thin lines (184,200,215)
+- twig (faint), box 543,213 to 587,395: 5 thin lines (85,81,91); 3 thin lines (184,200,215)
+
+forest:
+- fir, box -48,221 to 71,427: trunk (36,43,45) to (34,41,45), box 9,221 to 14,427, top at 10,221; pine (39,58,69) to (17,31,38), box -48,221 to 71,417, top at 11,221; 8 thin lines (58,65,66); 8 small patches (75,93,104); 8 small patches (164,184,201)
+- fir, box 20,65 to 178,408: trunk (36,43,45) to (34,41,45), box 96,65 to 102,408, top at 97,65; pine (39,58,69) to (17,31,38), box 20,65 to 178,391, top at 98,65; 8 thin lines (58,65,66); 8 small patches (75,93,104); 8 small patches (164,184,201)
+- fir, box 106,52 to 287,408: trunk (36,43,45) to (34,41,45), box 193,52 to 200,408, top at 194,52; pine (39,58,69) to (17,31,38), box 106,52 to 287,391, top at 196,52; 8 thin lines (58,65,66); 8 small patches (75,93,104); 8 small patches (164,184,201)
+- fir, box 168,128 to 309,416: trunk (36,43,45) to (34,41,45), box 236,128 to 241,416, top at 237,128; pine (39,58,69) to (17,31,38), box 168,128 to 309,402, top at 238,128; 8 thin lines (58,65,66); 8 small patches (75,93,104); 8 small patches (164,184,201)
+- fir, box 205,42 to 432,409: trunk (36,43,45) to (34,41,45), box 315,42 to 323,409, top at 316,42; pine (39,58,69) to (17,31,38), box 205,42 to 432,391, top at 318,42; 8 thin lines (58,65,66); 8 small patches (75,93,104); 8 small patches (164,184,201)
+- fir, box 295,111 to 471,401: trunk (36,43,45) to (34,41,45), box 380,111 to 387,401, top at 381,111; pine (39,58,69) to (17,31,38), box 295,111 to 471,387, top at 383,111; 8 thin lines (58,65,66); 8 small patches (75,93,104); 8 small patches (164,184,201)
+- fir, box 354,40 to 566,413: trunk (36,43,45) to (34,41,45), box 456,40 to 464,413, top at 457,40; pine (39,58,69) to (17,31,38), box 354,40 to 566,395, top at 459,40; 8 thin lines (58,65,66); 8 small patches (75,93,104); 8 small patches (164,184,201)
+- fir, box 420,111 to 587,399: trunk (36,43,45) to (34,41,45), box 501,111 to 507,399, top at 501,111; pine (39,58,69) to (17,31,38), box 420,111 to 587,385, top at 503,111; 8 thin lines (58,65,66); 8 small patches (75,93,104); 8 small patches (164,184,201)
+- fir, box 524,95 to 697,408: trunk (36,43,45) to (34,41,45), box 608,95 to 614,408, top at 608,95; pine (39,58,69) to (17,31,38), box 524,95 to 697,393, top at 610,95; 8 thin lines (58,65,66); 8 small patches (75,93,104); 8 small patches (164,184,201)
+- fir, box 625,105 to 804,404: trunk (36,43,45) to (34,41,45), box 711,105 to 718,404, top at 712,105; pine (39,58,69) to (17,31,38), box 625,105 to 804,389, top at 714,105; 8 thin lines (58,65,66); 8 small patches (75,93,104); 8 small patches (164,184,201)
+- fir, box 616,173 to 735,398: trunk (36,43,45) to (34,41,45), box 673,173 to 678,398, top at 674,173; pine (39,58,69) to (17,31,38), box 616,173 to 735,387, top at 675,173; 8 thin lines (58,65,66); 8 small patches (75,93,104); 8 small patches (164,184,201)
+- 16 thin lines (81,71,64), 3 px wide, inside 145,119 to 745,386
+- 11 thin lines (112,112,121), 2 px wide, inside 142,225 to 793,397
+- 18 small patches (193,208,223), at 166,228 223,199 425,228 515,262 595,236 659,270 748,266 762,255 773,287 699,282 …
+
+snowfield:
+- snow: (167,189,213) to (169,195,223), box 0,377 to 800,565, outline 0,386 100,383 243,385 293,385 397,382 800,377 800,565 0,565
+- 5 thin lines (196,213,230), 2 px wide, faint, inside 0,389 to 800,545
+- 57 thin lines (219,229,237), 2 px wide, inside 0,403 to 800,557
+- 26 thin lines (219,229,237), 3 px wide, inside 0,427 to 800,509
+- 28 × snowClump: small patches (210,222,235), each about 58 wide and 8 high, at 28,453 141,453 285,449 367,447 429,446 545,441 657,432 769,446 114,482 239,518 281,527 350,524 381,520 415,516 446,512 469,518 522,504 689,514 740,521 778,514 810,527 360,534 414,548 489,546 548,537 594,534 661,547 735,559
+- 4 thin lines (100,126,152), 2 px wide, inside 83,379 to 697,565
+
+fox-shadow:
+- (108,137,168), box 462,513 to 670,529, outline 462,525 493,520 573,513 655,518 670,525 614,529 533,527 490,529
+- (212,224,235), box 486,518 to 595,528, outline 486,524 512,518 567,520 595,524 558,528 503,528
+
+fox:
+- tail: (36,35,36) to (177,138,87), box 546,492 to 666,522, outline 546,500 620,492 617,496 655,503 652,507 666,518 561,521 551,515
+- 10 thin lines (176,139,90), 2 px wide, inside 562,496 to 652,515
+- 8 thin lines (56,43,34), 2 px wide, inside 566,498 to 645,518
+- body: (164,91,41) to (53,43,39), box 502,440 to 562,518, outline 503,440 536,457 559,491 560,512 550,518 527,514 508,490 502,468
+- chest: (217,220,224) to (77,69,65), box 502,479 to 547,520, outline 505,479 519,498 524,493 530,506 547,518 530,520 508,506 502,487
+- (200,201,198), box 520,489 to 543,518, outline 523,491 531,491 529,500 532,509 543,517 534,518 524,511 520,503
+- (102,94,86), box 533,490 to 560,517, outline 538,493 548,490 559,499 560,506 554,516 543,516 534,507 538,493
+- line (142,130,114), 2 px wide: 540,496 548,495 555,502 553,511 539,509 542,501 548,507
+- (123,53,25), box 492,443 to 524,497, outline 498,443 510,449 520,459 524,473 522,487 516,497 507,493 492,459
+- leg: (26,29,32) to (140,69,30), box 473,465 to 493,524, outline 473,465 491,472 492,478 491,492 484,522 477,524 480,501 480,486
+- leg: (26,29,32) to (140,69,30), box 486,471 to 506,525, outline 492,471 505,475 506,484 505,491 495,524 486,525 486,520 493,491
+- (23,27,30), box 476,521 to 497,525, outline 487,521 495,521 497,525 486,525
+- body: (164,91,41) to (53,43,39), box 448,390 to 509,488, outline 455,412 449,390 465,402 489,390 506,440 502,482 492,488 455,431
+- ear: (179,161,138) to (194,185,164), box 452,393 to 461,414, outline 452,393 461,403 457,414 456,412 456,409 454,405 453,399 452,393
+- (213,201,177), box 452,394 to 458,409, outline 452,394 455,402 457,409 458,403
+- ear: (179,161,138) to (194,185,164), box 477,392 to 489,412, outline 477,405 481,398 484,395 488,392 489,393 489,395 488,409 483,412
+- (196,185,164), box 480,396 to 487,409
+- head: (182,123,75) to (176,108,62), box 453,402 to 487,437, outline 458,407 464,403 479,405 487,425 482,431 463,437 457,433 453,425
+- (201,203,201), box 455,423 to 489,439, outline 455,425 460,423 480,428 487,424 489,431 483,437 471,439 455,434
+- chest: (217,220,224) to (77,69,65), box 458,431 to 492,481, outline 458,434 484,434 489,443 488,457 492,468 489,481 478,475 465,450
+- (224,224,220), box 459,432 to 483,440, outline 459,434 464,436 469,436 479,432 483,435 479,438 470,440 462,438
+- (227,225,216), box 455,428 to 464,436
+- (21,29,34), box 454,431 to 458,436
+- dot (0,0,0) at 455,432
+- (61,37,26), box 469,418 to 477,423
+- dot (165,141,88) at 472,420
+- round, centre 473,421, 2 wide, 3 high, (16,21,23)
+- round, centre 473,419, 2 wide, 2 high, (233,222,208)
+- line (108,59,34), 1 px wide: 469,418 471,417 472,416 473,416 474,416 475,417 477,418
+- (212,216,220), box 462,439 to 486,478, outline 462,439 466,445 469,453 477,468 486,478 477,473 468,457 464,447
+- (123,126,132), faint, box 480,438 to 489,478, outline 480,438 484,444 486,452 484,463 489,478 480,465 482,456 480,448
+- 25 thin lines (192,138,86), 1 px wide, inside 458,404 to 545,496
+- 16 thin lines (75,43,27), 1 px wide, inside 490,431 to 555,503
+- 13 thin lines (224,225,226), 1 px wide, inside 460,439 to 488,475
+- 8 thin lines (98,106,118), 1 px wide, inside 468,442 to 488,475
+- 9 thin lines (177,162,142), 1 px wide, inside 537,496 to 555,516
+- 6 thin lines (224,216,199), 1 px wide, inside 531,503 to 561,517
+- 12 small patches (217,201,176), at 459,416 466,412 481,416 486,429 493,439 503,451 514,454 521,459 531,468 538,477 …
+
+foreground:
+- 6 thin lines (92,81,75), 1 px wide, inside 733,528 to 786,553
+- 10 thin lines (210,223,235), 2 px wide, inside 0,557 to 800,564
